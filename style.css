@@ -1,0 +1,108 @@
+body{
+    font-family: Arial;
+    background:#e9eef3;
+}
+
+/* Bloc principal */
+.container{
+    width:650px;
+    margin:40px auto;
+    background:white;
+    border:1px solid #ccc;
+    border-radius:8px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+
+/* Titre */
+.header{
+    background:#dedede;
+    padding:15px;
+    text-align:center;
+    border-radius:8px 8px 0 0;
+}
+
+/* Info */
+.info{
+    color:#b30000;
+    padding:10px 20px;
+    font-size:14px;
+}
+
+/* Lignes formulaire */
+.form-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 20px;
+}
+
+/* Alternance des fonds */
+.white{ background:white; }
+.grey{ background:#f2f2f2; }
+
+/* Label */
+label{
+    width:40%;
+    font-weight:bold;
+    color:#444;
+}
+
+/* Champs */
+input, select{
+    width:55%;
+    padding:9px;
+    border:1px solid #bbb;
+    border-radius:5px;
+}
+
+/* Boutons généraux */
+.btn{
+    background:#4CAF50;
+    color:white;
+    border:none;
+    padding:10px 25px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.btn-red{
+    background:#e24a42;
+}
+
+.btn-blue{
+    background:#46b2d6;
+    padding:10px 25px; /* même taille que les autres boutons */
+    border-radius:6px;
+    cursor:pointer;
+    color:white;
+    font-weight:bold;
+}
+
+/* Zone boutons fin */
+.buttons{
+    text-align:center;
+    padding:15px;
+}
+
+/* CAPTCHA bloc interne */
+.captcha-block{
+    display:flex;
+    flex-direction:column;
+}
+
+/* Code texte */
+.captcha-img{
+    font-size:22px;
+    font-weight:bold;
+    font-family: 'courier new', monoscape;
+    letter-spacing:5px;
+    color: #222;
+    text-shadow: 1px 1px 0 #999;
+}
+
+.captcha-row {
+    display: flex;
+    justify-content: space-between; /* bouton à gauche, code à droite */
+    align-items: center;
+    padding: 12px 20px; /* comme les autres form-row */
+}
